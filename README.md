@@ -51,3 +51,15 @@ Whenever an item is added or deleted, the `updateUI()` function re-calculates th
 
 click here to see my project:
         https://expense-tracker-beta-rouge.vercel.app/
+
+Here are some screenshots
+
+<img width="1919" height="1022" alt="Image" src="https://github.com/user-attachments/assets/a006bfcc-fed5-49c1-b212-0f6087a12fd4" />
+
+<img width="1919" height="1017" alt="Image" src="https://github.com/user-attachments/assets/0c1b8105-5b9e-4037-8088-cea8441c6798" />
+
+<img width="1919" height="1029" alt="Image" src="https://github.com/user-attachments/assets/fed8aff2-e9e8-4c76-9b63-c14fe671fb49" />
+
+<img width="1918" height="1026" alt="Image" src="https://github.com/user-attachments/assets/4d39323c-5a47-4790-8779-730e88d37965" />
+
+<img width="1919" height="1027" alt="Image" src="https://github.com/user-attachments/assets/50d27c5a-a33e-4634-ad55-2d7614729d8c" />
