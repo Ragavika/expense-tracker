@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mission: Cash-Flow</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Cash-Flow Dashboard</h1>
+
+      <section class="controls">
+        <div class="input-group">
+          <input
+            type="number"
+            id="salaryInput"
+            placeholder="Enter Total Salary"
+          />
+          <button id="setSalaryBtn">Set Salary</button>
+        </div>
+        <hr />
+        <div class="input-group">
+          <input type="text" id="expName" placeholder="Expense Name" />
+          <input type="number" id="expAmount" placeholder="Amount" />
+          <button id="addExpenseBtn">Add Expense</button>
+        </div>
+      </section>
+
+      <section class="display">
+        <div class="stat-card">
+          <div class="balance-info">
+            <h3>Total Salary: $ <span id="displaySalary">0</span></h3>
+            <h3>Remaining: $ <span id="displayBalance">0</span></h3>
+          </div>
+          <div class="chart-container">
+            <canvas id="balanceChart"></canvas>
+          </div>
+        </div>
+
+        <ul id="expenseList"></ul>
+      </section>
+
+      <div class="balance-info">
+        <p
+          id="warningMessage"
+          style="
+            color: #ff4757;
+            font-weight: bold;
+            margin-top: 10px;
+            display: none;
+          "
+        ></p>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
